@@ -1,0 +1,90 @@
+@charset "UTF-8";
+
+html{
+    font-size: 100%;
+}
+.body{
+    background-color: beige;
+}
+.bodydark{
+    background-color: rgb(22, 22, 22);
+}
+.light{
+    color: black;
+}
+.dark{
+    color: white;
+}
+h1{
+    text-align: center;
+}
+.Navy{
+    color: navy;
+}
+.Navydark{
+    color: rgb(0, 0, 255);
+}
+main{
+    width: 95%;
+    margin: auto;
+    padding: 10px;
+}
+.intro{
+    text-align: center;
+    font-size: 140%;
+}
+ul{
+    border: 3px black solid;
+    padding: 25px;
+    text-decoration: none;
+}
+.uldark{
+    border: 3px white solid;
+    padding: 25px;
+}
+.main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+}
+.dotted{
+    width: 350px;
+    color: navy;
+    border-bottom: navy solid 4px;
+}
+.dotteddark{
+    width: 350px;
+    color: rgb(0, 0, 255);
+    border-bottom: rgb(0, 0, 255) solid 4px;
+}
+.text{
+    grid-column: 1/4;
+    font-size: 120%;
+    margin: 20px;
+    line-height: 2;
+}
+.photo{
+    width: 500px;
+}
+table{
+    text-align: center;
+    border-collapse: collapse;
+    border: 3px navy solid;
+    margin: 10px;
+}
+.table{
+    grid-column: 1/4;   
+}
+th, td{
+    border: 3px navy solid;
+}
+button{
+    background: deepskyblue;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 1rem;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+}
